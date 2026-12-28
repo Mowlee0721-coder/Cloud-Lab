@@ -1,0 +1,42 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# AWS credentials and SSH keys
+.aws/
+*.pem
+*.key
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+crash.log
+*.tfplan
+
+# Logs
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
