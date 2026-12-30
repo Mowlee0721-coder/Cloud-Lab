@@ -1,0 +1,53 @@
+
+[
+    {
+        "id": "linux",
+        "name": "Linux",
+        "description": "Practice Linux commands and shell scripting"
+    },
+    {
+        "id": "python",
+        "name": "Python",
+        "description": "Practice Python programming"
+    },
+    {
+        "id": "java",
+        "name": "Java",
+        "description": "Practice Java programming"
+    },
+    {
+        "id": "javascript",
+        "name": "JavaScript",
+        "description": "Practice JavaScript using Node.js"
+    },
+    {
+        "id": "c",
+        "name": "C",
+        "description": "Practice C programming using GCC"
+    },
+    {
+        "id": "cpp",
+        "name": "C++",
+        "description": "Practice C++ programming using G++"
+    },
+    {
+        "id": "mysql",
+        "name": "MySQL",
+        "description": "Practice SQL using MySQL"
+    },
+    {
+        "id": "postgresql",
+        "name": "PostgreSQL",
+        "description": "Practice PostgreSQL database operations"
+    },
+    {
+        "id": "go",
+        "name": "Go",
+        "description": "Practice Go programming"
+    },
+    {
+        "id": "docker",
+        "name": "Docker",
+        "description": "Practice containerization using Docker"
+    }
+]
