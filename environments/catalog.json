@@ -1,53 +1,62 @@
-
-[
+﻿[
     {
         "id": "linux",
         "name": "Linux",
-        "description": "Practice Linux commands and shell scripting"
+        "description": "Practice Linux commands and shell scripting",
+        "setup_script": "linux.sh"
     },
     {
         "id": "python",
         "name": "Python",
-        "description": "Practice Python programming"
+        "description": "Practice Python programming",
+        "setup_script": "python.sh"
     },
     {
         "id": "java",
         "name": "Java",
-        "description": "Practice Java programming"
+        "description": "Practice Java programming",
+        "setup_script": "java.sh"
     },
     {
         "id": "javascript",
         "name": "JavaScript",
-        "description": "Practice JavaScript using Node.js"
+        "description": "Practice JavaScript using Node.js",
+        "setup_script": "nodejs.sh"
     },
     {
         "id": "c",
         "name": "C",
-        "description": "Practice C programming using GCC"
+        "description": "Practice C programming using GCC",
+        "setup_script": "c.sh"
     },
     {
         "id": "cpp",
         "name": "C++",
-        "description": "Practice C++ programming using G++"
+        "description": "Practice C++ programming using G++",
+        "setup_script": "cpp.sh"
     },
     {
         "id": "mysql",
         "name": "MySQL",
-        "description": "Practice SQL using MySQL"
+        "description": "Practice SQL using MySQL",
+        "setup_script": "mysql.sh"
     },
     {
         "id": "postgresql",
         "name": "PostgreSQL",
-        "description": "Practice PostgreSQL database operations"
+        "description": "Practice PostgreSQL database operations",
+        "setup_script": "postgresql.sh"
     },
     {
         "id": "go",
         "name": "Go",
-        "description": "Practice Go programming"
+        "description": "Practice Go programming",
+        "setup_script": "go.sh"
     },
     {
         "id": "docker",
         "name": "Docker",
-        "description": "Practice containerization using Docker"
+        "description": "Practice containerization using Docker",
+        "setup_script": "docker.sh"
     }
 ]
